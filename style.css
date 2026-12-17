@@ -62,7 +62,7 @@ footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid #1
 
 /* Experience: 3 visible, scroll-driven (middle one large, outer ones small) */
 .jobs-list{list-style:none;max-width:760px}
-.job{margin-bottom:14px;background:var(--card);border:1px solid #334155;border-radius:12px;padding:18px 24px}
+.job{margin-bottom:14px;background:var(--card);border-radius:12px;padding:18px 24px}
 .job h3{font-size:1.2rem;margin:4px 0 8px}
 .job .at{color:var(--accent)}
 .job .desc{color:var(--text);margin-bottom:8px}
@@ -235,3 +235,9 @@ body:has(#skills [data-skill="uml"]:is(:hover,:focus)) .stack-chips a[data-skill
 .decode::after{display:none}
 .layer.name{position:static;inset:auto}
 .name i{animation-delay:calc(.3s + var(--i)*.09s)}
+
+/*LOGOFIT*/
+.co-logo{width:104px;height:56px;min-width:0;max-width:none;padding:6px 8px}
+.co-link{display:block;flex:none;width:100%;height:100%}
+.co-logo img{display:block;width:100%;height:100%;max-width:none;object-fit:contain;object-position:center}
+@media(max-width:760px){.co-logo{width:76px;height:40px;padding:5px 6px}.co-logo img{height:100%;max-width:none}}
